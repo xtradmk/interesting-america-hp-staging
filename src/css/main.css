@@ -221,12 +221,6 @@ body.subpage-home main{overflow:hidden}
 .about-page-heading .letter-reveal-word{display:inline-block;white-space:nowrap}
 .about-page-heading .letter-reveal-char{display:inline-block;color:#cfd4da;transition:color .28s ease}
 
-.about-page-process{
-  display:grid;
-  grid-template-columns:minmax(0,.38fr) minmax(0,1fr);
-  gap:clamp(36px,5vw,72px);
-  align-items:start;
-}
 .about-page-process__steps{
   margin:0;
   padding:0;
@@ -236,10 +230,10 @@ body.subpage-home main{overflow:hidden}
 }
 .about-page-process__step{
   display:grid;
-  grid-template-columns:2rem minmax(0,.66fr) minmax(0,1fr);
+  grid-template-columns:2rem minmax(12rem,.52fr) minmax(0,1fr);
   align-items:baseline;
   column-gap:clamp(17px,2.25vw,34px);
-  padding-block:clamp(24px,2.7vw,39px);
+  padding-block:clamp(24px,2.4vw,34px);
   border-block-start:1px solid #d7dce2;
 }
 .about-page-process__number{
@@ -258,20 +252,13 @@ body.subpage-home main{overflow:hidden}
   letter-spacing:-.047em;
 }
 .about-page-process__step p{
-  max-width:47ch;
+  max-width:66ch;
   margin:0;
   color:#444c59;
   font-size:clamp(16px,1.22vw,18px);
   line-height:1.57;
   letter-spacing:-.015em;
   text-wrap:pretty;
-}
-@media (max-width:1040px){
-  .about-page-process__step{grid-template-columns:2rem minmax(0,1fr);row-gap:8px}
-  .about-page-process__step p{grid-column:2}
-}
-@media (max-width:900px){
-  .about-page-process{grid-template-columns:minmax(0,1fr);gap:clamp(18px,2.2vw,24px)}
 }
 
 .about-page-projects{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,2.4vw,34px)}
@@ -795,7 +782,8 @@ body.subpage-editorial .section{padding:clamp(84px,9vw,140px) 0;border-bottom:1p
   .subpage-home-section .section-lead{max-width:none;font-size:18px}
   .about-page-section{padding:34px 0}
   .about-page-heading{max-width:none;font-size:clamp(30px,9.4vw,42px)}
-  .about-page-process__step{grid-template-columns:1.45rem minmax(0,1fr);column-gap:15px}
+  .about-page-process__step{grid-template-columns:1.45rem minmax(0,1fr);column-gap:15px;row-gap:8px}
+  .about-page-process__step p{grid-column:2;max-width:47ch}
   .about-page-projects{grid-template-columns:1fr;gap:18px}
   .about-page-project-card{border-radius:22px}
   .about-page-project-card__media{aspect-ratio:16 / 10}

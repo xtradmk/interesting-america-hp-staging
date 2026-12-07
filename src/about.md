@@ -25,7 +25,7 @@ hero_link_url: /contact/
 {% include "modules/subpage-home-hero.njk" %}
 
 <section class="story-section about-page-section about-page-section--process" id="about-content" aria-labelledby="about-process-title">
-  <div class="wrap-wide about-page-process">
+  <div class="wrap-wide about-page-shell">
     <h2 class="about-page-heading fade" id="about-process-title" data-letter-reveal>How we work</h2>
     <ol class="about-page-process__steps" role="list">
       <li class="about-page-process__step">
