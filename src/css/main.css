@@ -192,7 +192,7 @@ body.subpage-home main{overflow:hidden}
 .page-thank-you .hero-link-cta--static{margin:0}
 .page-thank-you .hero-kicker,
 .page-thank-you .hero-page-copy{max-width:40ch;font-size:clamp(18px,1.7vw,24px);line-height:1.48;letter-spacing:-.02em}
-.page-thank-you .hero-page-title{max-width:15ch;font-size:clamp(26px,3.9vw,58px);line-height:1.02;letter-spacing:-.04em}
+.page-thank-you .hero-page-title{max-width:none;min-height:0;font-size:clamp(26px,3.9vw,58px);line-height:1.02;letter-spacing:-.04em}
 .page-thank-you .hero-link-cta--static{font-size:clamp(26px,3.9vw,58px);line-height:1.02;letter-spacing:-.04em}
 
 .page-about .hero-kicker,
@@ -728,7 +728,6 @@ body.subpage-editorial .section{padding:clamp(84px,9vw,140px) 0;border-bottom:1p
   .page-thank-you .hero-copy-block--subpage{--home-hero-gap:16px;grid-template-rows:max-content max-content max-content}
   .page-thank-you .hero-kicker,
   .page-thank-you .hero-page-copy{max-width:none;font-size:17px}
-  .page-thank-you .hero-page-title{font-size:clamp(28px,8.4vw,38px);line-height:1.08}
   .page-thank-you .hero-link-cta--static{font-size:clamp(20px,7vw,32px)}
   .page-terms .hero-mobile-hide{display:none}
   .hero-home-subcopy{max-width:none;font-size:17px}
