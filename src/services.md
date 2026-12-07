@@ -7,8 +7,8 @@ templateEngineOverride: njk
 hero_dimming_percent: 100
 hero_image1: /images/uploads/hero-sofi-2025.jpg
 hero_caption1: 2028 Stadium, Inglewood, CA · Olympic Ceremonies and Swimming Venue
-hero_image2: /images/uploads/hero-atl-marriott-marquis.jpg
-hero_caption2: Marriott Marquis**** · Atlanta, GA
+hero_image2: /images/uploads/hero-los-angeles-ca.jpg
+hero_caption2: Los Angeles, CA · Host City of the 2028 Summer Olympics
 hero_image3: /images/uploads/hero-colony-hotel-mia.jpg
 hero_caption3: The Colony Hotel*** · Miami Beach, FL
 hero_image4: /images/uploads/hero-paris-stadium.jpg
