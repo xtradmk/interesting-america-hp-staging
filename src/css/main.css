@@ -251,6 +251,10 @@ body.subpage-home main{overflow:hidden}
   line-height:1.17;
   letter-spacing:-.047em;
 }
+.about-page-process__steps.has-scroll-focus .about-page-process__step:not(.is-active) h3{color:#6b7480}
+@media (prefers-reduced-motion:no-preference){
+  .about-page-process__step h3{transition:color .24s ease}
+}
 .about-page-process__step p{
   max-width:66ch;
   margin:0;

@@ -403,6 +403,8 @@
   const initAboutInteractions = () => {
     if (!document.body.classList.contains('page-about')) return;
 
+    const processList = document.querySelector('.about-page-process__steps');
+    const processSteps = Array.from(processList?.children || []);
     const projectCards = Array.from(document.querySelectorAll('[data-about-project-card]'));
     const timeline = document.querySelector('[data-about-timeline]');
     const timelineEntries = Array.from(document.querySelectorAll('[data-about-timeline-entry]'));
@@ -421,13 +423,12 @@
       });
     }
 
-    if (timeline && timelineEntries.length) {
-      const syncTimeline = () => {
-        const focusY = window.innerHeight * 0.5;
-        let activeEntry = timelineEntries[0];
-        let bestDistance = Number.POSITIVE_INFINITY;
+    const activateClosest = (entries, focusY, enabled = true) => {
+      let activeEntry = null;
+      let bestDistance = Number.POSITIVE_INFINITY;
 
-        timelineEntries.forEach((entry) => {
+      if (enabled) {
+        entries.forEach((entry) => {
           const rect = entry.getBoundingClientRect();
           const center = rect.top + rect.height * 0.5;
           const distance = Math.abs(center - focusY);
@@ -436,21 +437,37 @@
             activeEntry = entry;
           }
         });
+      }
 
-        timelineEntries.forEach((entry) => {
-          entry.classList.toggle('is-active', entry === activeEntry);
-        });
+      entries.forEach((entry) => {
+        entry.classList.toggle('is-active', entry === activeEntry);
+      });
+      return activeEntry;
+    };
 
+    if (processSteps.length) processList.classList.add('has-scroll-focus');
+
+    const syncAboutScrollFocus = () => {
+      const focusY = window.innerHeight * 0.5;
+      if (processSteps.length) {
+        const { top, bottom } = processList.getBoundingClientRect();
+        activateClosest(processSteps, focusY, top <= focusY && focusY <= bottom);
+      }
+
+      if (timeline && timelineEntries.length) {
+        const activeEntry = activateClosest(timelineEntries, focusY);
         const timelineRect = timeline.getBoundingClientRect();
         const activeRect = activeEntry.getBoundingClientRect();
         const nodeOffset = parseFloat(getComputedStyle(timeline).getPropertyValue('--about-timeline-node-offset')) || 16.5;
         const progress = Math.max(0, activeRect.top - timelineRect.top + nodeOffset);
         timeline.style.setProperty('--about-timeline-progress', `${progress.toFixed(1)}px`);
-      };
+      }
+    };
 
-      window.addEventListener('scroll', syncTimeline, { passive: true });
-      window.addEventListener('resize', syncTimeline, { passive: true });
-      syncTimeline();
+    if (processSteps.length || (timeline && timelineEntries.length)) {
+      window.addEventListener('scroll', syncAboutScrollFocus, { passive: true });
+      window.addEventListener('resize', syncAboutScrollFocus, { passive: true });
+      syncAboutScrollFocus();
     }
   };
 
