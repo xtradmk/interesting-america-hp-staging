@@ -3,7 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>{% if page.url == '/' %}{{ site.name }}{% elif title %}{{ title }} | {{ site.name }}{% else %}{{ site.name }}{% endif %}</title>
+  {%- set tabSiteName = site.name | replace(" · ", " | ") %}
+  <title>{% if page.url != '/' and title %}{{ title }} | {% endif %}{{ tabSiteName }}</title>
   <meta name="description" content="{{ description or site.description }}">
   <link rel="icon" type="image/png" sizes="32x32" href="{{ '/assets/favicons/20261126/tab-light.png' | url }}" data-dark-favicon="{{ '/assets/favicons/20261126/tab-dark.png' | url }}">
   <script src="{{ '/js/favicon.js' | url }}?v=20261126-01"></script>
