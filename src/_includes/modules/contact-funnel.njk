@@ -9,7 +9,7 @@
           <div class="contact-funnel__step-header">
             <div>
               <h2 class="contact-funnel__step-title">Send your request</h2>
-              <p class="contact-funnel__step-subtitle">Start with your contact information and event. You can add details after sending your request.</p>
+              <p class="contact-funnel__step-subtitle">Start with your contact information. You can add details after sending your request.</p>
             </div>
           </div>
           <div class="contact-funnel__fields">
@@ -26,18 +26,8 @@
               <input type="email" name="email" placeholder="name@company.com" required>
             </label>
             <label>
-              <span>Event*</span>
-              <select name="event" required>
-                <option value="" selected disabled>Select event</option>
-                <option>Super Bowl LXI 2027</option>
-                <option>UCL Final Madrid 2027</option>
-                <option>Women's World Cup Brazil 2027</option>
-                <option>LA28</option>
-                <option>UEFA EURO 2028</option>
-                <option>French Alps 2030</option>
-                <option>FIFA World Cup 2030</option>
-                <option>Other</option>
-              </select>
+              <span>Event (optional)</span>
+              <input type="text" name="event" placeholder="e.g. LA28" maxlength="1200">
             </label>
             <div class="contact-funnel__field--full contact-funnel__toggle contact-funnel__toggle--legal">
               <input id="accept-legal" type="checkbox" name="accept_legal" required>
