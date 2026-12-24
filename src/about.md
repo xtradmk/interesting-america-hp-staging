@@ -12,7 +12,7 @@ hero_caption2: Marriott Marquis**** · Atlanta, GA
 hero_image3: /images/uploads/hero-dallas-tx.jpg
 hero_caption3: Dallas, TX · 2026 Soccer World Cup Host City
 hero_image4: /images/uploads/hero-paris-stadium.jpg
-hero_caption4: Stade de France, Paris, France · Summer Olympics 2024
+hero_caption4: Stade de France, Paris, France · Summer Games 2024
 hero_image5: /images/uploads/hero-southafrica.jpeg
 hero_caption5: Soccer City Stadium, Johannesburg, South Africa · World Cup 2010
 hero_title: Sourcing and<br>coordinating,<br>as required by<br>complex event travel.

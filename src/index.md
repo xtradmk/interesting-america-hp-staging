@@ -5,7 +5,7 @@ description: Accommodation, transfers and hospitality for major global sports ev
 pageClasses: page-home
 hero_dimming_percent: 100
 hero_image1: /images/uploads/hero-los-angeles-ca.jpg
-hero_caption1: Los Angeles, CA · Host City of the 2028 Summer Olympics
+hero_caption1: Los Angeles, CA · Host City of the 2028 Summer Games
 hero_image2: /images/uploads/hero-st-regis-san-francisco.jpg
 hero_caption2: The St. Regis***** · San Francisco, CA
 hero_image3: /images/uploads/hero-atl-marriott-marquis.jpg
@@ -21,7 +21,7 @@ hero_caption7: The Colony Hotel*** · Miami Beach, FL
 hero_image8: /images/uploads/hero-sofi-2025.jpg
 hero_caption8: 2028 Stadium, Inglewood, CA · Olympic Ceremonies and Swimming Venue
 hero_image9: /images/uploads/hero-paris-stadium.jpg
-hero_caption9: Stade de France, Paris, France · Summer Olympics 2024
+hero_caption9: Stade de France, Paris, France · Summer Games 2024
 hero_image10: /images/uploads/hero-southafrica.jpeg
 hero_caption10: Soccer City Stadium, Johannesburg, South Africa · World Cup 2010
 ---
@@ -69,7 +69,7 @@ hero_caption10: Soccer City Stadium, Johannesburg, South Africa · World Cup 201
         <span>2027 Super Bowl</span>
         <span>2027 Women's World Cup</span>
         <span>2027 Champions League Final</span>
-        <span>2028 Summer Olympics</span>
+        <span>2028 Summer Games</span>
       </p>
       <a class="hero-link-cta hero-link-cta--home" href="{{ '/contact/' | url }}">
         <span class="hero-link-cta__text">Get in Touch</span>
