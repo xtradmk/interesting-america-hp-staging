@@ -67,11 +67,11 @@ hero_link_url: /contact/
 
         <article class="about-page-project-card fade" data-about-project-card tabindex="0">
           <figure class="about-page-project-card__media">
-            <img src="{{ '/images/uploads/tokyo 2020+1.jpg' | url }}" alt="Tokyo accommodation setting for the 2020+1 Olympic Games project">
+            <img src="{{ '/images/uploads/tokyo 2020+1.jpg' | url }}" alt="Tokyo accommodation setting for the 2020+1 Summer Games project">
           </figure>
           <div class="about-page-project-card__body">
-            <h3 class="about-page-project-card__title">2020+1 Olympic Games, Tokyo</h3>
-            <p class="about-page-project-card__summary">Managed Olympic accommodation challenges including reservation rollovers and COVID bubble compliance.</p>
+            <h3 class="about-page-project-card__title">2020+1 Summer Games, Tokyo</h3>
+            <p class="about-page-project-card__summary">Managed accommodation challenges during the Games including reservation rollovers and COVID bubble compliance.</p>
             <p class="about-page-project-card__detail"><strong>Key clients included</strong> USTA and adidas.</p>
             <p class="about-page-project-card__detail"><strong>Highlight project:</strong> Executed emergency rebooking 48 hours before guest arrival, securing alternative high-level accommodation in Tokyo under extreme time pressure.</p>
           </div>
@@ -79,10 +79,10 @@ hero_link_url: /contact/
 
         <article class="about-page-project-card fade" data-about-project-card tabindex="0">
           <figure class="about-page-project-card__media">
-            <img src="{{ '/images/uploads/cortina 2026.jpg' | url }}" alt="Mountain hospitality setting for the 2026 Winter Olympic Games project in Milano Cortina">
+            <img src="{{ '/images/uploads/cortina 2026.jpg' | url }}" alt="Mountain hospitality setting for the 2026 Winter Games project in Milano Cortina">
           </figure>
           <div class="about-page-project-card__body">
-            <h3 class="about-page-project-card__title">2026 Winter Olympic Games, Milano Cortina</h3>
+            <h3 class="about-page-project-card__title">2026 Winter Games, Milano Cortina</h3>
             <p class="about-page-project-card__summary">Supported NOCs, sponsors, elite athletes and VIP guests across the Games. In the Livigno Mountain Cluster alone, 24 properties were contracted, delivering 3,800 room nights for more than 200 guests including crew, athletes, senior management and sponsor VIPs.</p>
             <p class="about-page-project-card__detail"><strong>Key clients included</strong> VISA and AB InBev.</p>
             <p class="about-page-project-card__detail"><strong>Highlight project:</strong> Media hub venue and VVIP accommodation for AB InBev's Corona brand.</p>
@@ -133,7 +133,7 @@ hero_link_url: /contact/
         </article>
 
         <article class="about-page-timeline-entry fade" data-about-timeline-entry>
-          <h3>2012 Olympic &amp; Paralympic Games, London</h3>
+          <h3>2012 Summer Games, London</h3>
           <p>Hotels and ground transport for our clients in London.</p>
         </article>
 
@@ -143,7 +143,7 @@ hero_link_url: /contact/
         </article>
 
         <article class="about-page-timeline-entry fade" data-about-timeline-entry>
-          <h3>2016 Olympic Games, Rio de Janeiro</h3>
+          <h3>2016 Summer Games, Rio de Janeiro</h3>
           <p>Rooms for NOCs, sponsors and media, including long-stay crew accommodation for the adidas House.</p>
         </article>
 
@@ -153,7 +153,7 @@ hero_link_url: /contact/
         </article>
 
         <article class="about-page-timeline-entry fade" data-about-timeline-entry>
-          <h3>2021 Olympic Games, Tokyo</h3>
+          <h3>2021 Summer Games, Tokyo</h3>
           <p>Accommodation support for clients navigating pandemic restrictions at the postponed Tokyo 2020 Games.</p>
         </article>
 
@@ -168,12 +168,12 @@ hero_link_url: /contact/
         </article>
 
         <article class="about-page-timeline-entry fade" data-about-timeline-entry>
-          <h3>2024 Olympic &amp; Paralympic Games, Paris</h3>
+          <h3>2024 Summer Games, Paris</h3>
           <p>Hotels and transfers for clients across Paris, including P&amp;G and SRG Television.</p>
         </article>
 
         <article class="about-page-timeline-entry fade" data-about-timeline-entry>
-          <h3>2026 Winter Olympic Games, Milano-Cortina</h3>
+          <h3>2026 Winter Games, Milano-Cortina</h3>
           <p>3,800 room nights for our clients in Livigno.</p>
         </article>
 

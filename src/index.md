@@ -19,7 +19,7 @@ hero_caption6: Maracana Stadium, Rio de Janiero, Brazil · 2014 World Cup Final 
 hero_image7: /images/uploads/hero-colony-hotel-mia.jpg
 hero_caption7: The Colony Hotel*** · Miami Beach, FL
 hero_image8: /images/uploads/hero-sofi-2025.jpg
-hero_caption8: 2028 Stadium, Inglewood, CA · Olympic Ceremonies and Swimming Venue
+hero_caption8: 2028 Stadium, Inglewood, CA · Ceremonies and Swimming Venue
 hero_image9: /images/uploads/hero-paris-stadium.jpg
 hero_caption9: Stade de France, Paris, France · Summer Games 2024
 hero_image10: /images/uploads/hero-southafrica.jpeg
@@ -66,10 +66,10 @@ hero_caption10: Soccer City Stadium, Johannesburg, South Africa · World Cup 201
     <div class="hero-copy-block hero-copy-block--home">
       <h1 class="typewriter" data-text="We secure rooms&#10;for your groups&#10;at major global&#10;sports events.">We secure rooms<br>for your groups<br>at major global<br>sports events.</h1>
       <p class="hero-home-subcopy">
-        <span>2027 Super Bowl</span>
         <span>2027 Women's World Cup</span>
         <span>2027 Champions League Final</span>
         <span>2028 Summer Games</span>
+        <span>2030 Winter Games</span>
       </p>
       <a class="hero-link-cta hero-link-cta--home" href="{{ '/contact/' | url }}">
         <span class="hero-link-cta__text">Get in Touch</span>

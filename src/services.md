@@ -6,7 +6,7 @@ pageClasses: subpage-home page-services
 templateEngineOverride: njk
 hero_dimming_percent: 100
 hero_image1: /images/uploads/hero-sofi-2025.jpg
-hero_caption1: 2028 Stadium, Inglewood, CA · Olympic Ceremonies and Swimming Venue
+hero_caption1: 2028 Stadium, Inglewood, CA · Ceremonies and Swimming Venue
 hero_image2: /images/uploads/hero-los-angeles-ca.jpg
 hero_caption2: Los Angeles, CA · Host City of the 2028 Summer Games
 hero_image3: /images/uploads/hero-colony-hotel-mia.jpg
@@ -36,7 +36,7 @@ hero_link_url: /contact/
             We secure rooms for your groups at major global sports events.
           </h2>
           <div class="services-showcase__copy">
-            <p>With experience across ten World Cups and Olympic Games, we understand what major events demand from accommodation.</p>
+            <p>With experience across ten World Cups, Summer Games, and Winter Games, we understand what major events demand from accommodation.</p>
             <p>We work with sponsors and agencies to house guest-program attendees and staff during brand activations, and with media organizations to secure long-stay accommodation for technical crews, journalists, and broadcasters close to media centers.</p>
             <p>For federations, we source accommodation for friends and families of athletes and staff, placed close to the venues where their loved ones compete.</p>
           </div>
